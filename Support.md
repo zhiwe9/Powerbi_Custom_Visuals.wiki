@@ -1,0 +1,1 @@
+please contact the author (zhiwei.liu@va.gov)of this Powerbi custom visual for further technical support.
